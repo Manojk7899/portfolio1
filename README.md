@@ -4,7 +4,7 @@ A personal portfolio website for Manoj K, built as a responsive, dependency-free
 
 **Repository:** [https://github.com/Manojk7899/portfolio1](https://github.com/Manojk7899/portfolio1)
 
-**Live site:** [https://app.netlify.com/projects/manojportfolio78/overview](https://app.netlify.com/projects/manojportfolio78/overview)
+**Live demo:** [View Manoj's portfolio](https://manojportfolio78.netlify.app/)
 
 ## Live Preview
 
@@ -58,9 +58,7 @@ Then visit `http://localhost:8000`.
 
 ### Netlify
 
-The project is deployed and managed through Netlify:
-
-- [https://app.netlify.com/projects/manojportfolio78/overview](https://app.netlify.com/projects/manojportfolio78/overview)
+The live demo is hosted on Netlify: [View Manoj's portfolio](https://manojportfolio78.netlify.app/).
 
 ## Project Structure
 
