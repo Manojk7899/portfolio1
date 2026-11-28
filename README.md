@@ -2,6 +2,10 @@
 
 A personal portfolio website for Manoj K, built as a responsive, dependency-free HTML page.
 
+**Repository:** [https://github.com/Manojk7899/portfolio1](https://github.com/Manojk7899/portfolio1)
+
+**Live site:** [https://app.netlify.com/projects/manojportfolio78/overview](https://app.netlify.com/projects/manojportfolio78/overview)
+
 ## Live Preview
 
 Open `index.html` directly in a browser, or publish this repository with **GitHub Pages**.
@@ -51,6 +55,12 @@ Then visit `http://localhost:8000`.
 3. Under **Build and deployment**, select **Deploy from a branch**.
 4. Choose the `main` branch and the `/ (root)` folder.
 5. Save and wait for GitHub Pages to publish the site.
+
+### Netlify
+
+The project is deployed and managed through Netlify:
+
+- [https://app.netlify.com/projects/manojportfolio78/overview](https://app.netlify.com/projects/manojportfolio78/overview)
 
 ## Project Structure
 
