@@ -1,0 +1,25 @@
+# Local development
+
+# Python virtual environments
+.venv/
+venv/
+
+# macOS metadata
+.DS_Store
+
+# Windows metadata
+Thumbs.db
+
+# Editor and IDE settings
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Browser caches
+.cache/
